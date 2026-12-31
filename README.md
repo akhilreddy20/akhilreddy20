@@ -1,4 +1,4 @@
-### Hi, I'm Akhil Reddy 👋
+### Hi, I'm Akhil Reddy
 
 Software Engineer based in Hyderabad, India. I like the parts of systems that have to stay correct when things go wrong: retries, idempotency, concurrent updates and access control.
 
